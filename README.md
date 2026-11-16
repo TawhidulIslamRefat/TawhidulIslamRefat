@@ -60,7 +60,7 @@ To become a skilled **Software Engineer** and a strong problem solver, capable o
 ![Tools](https://go-skill-icons.vercel.app/api/icons?i=windows,git,github,vscode,postman,vite,npm,figma,daisyui,chrome&theme=dark)
 
 ### AI & AI Tools:
-![AI Tools](https://go-skill-icons.vercel.app/api/icons?i=claude,chatgpt,antigravity,cursor&theme=dark)
+![AI Tools](https://go-skill-icons.vercel.app/api/icons?i=claude,chatgpt,antigravity,cursor,opencode&theme=dark)
 
 ### Soft Skills:
 
